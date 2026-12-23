@@ -1,0 +1,11 @@
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Arduino IDE / build artifacts (builds happen outside the repo by default,
+# but ignore these in case local build folders ever appear here)
+build/
+*.hex
+*.bin
+*.elf
+*.map
